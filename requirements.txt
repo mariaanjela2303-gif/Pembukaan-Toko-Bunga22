@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+plotly
+openpyxl
+reportlab
+matplotlib
+jinja2
